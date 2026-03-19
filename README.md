@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:abhishek@samyama.ai">
-    <img src="https://img.shields.io/badge/abhishek%40samyama.ai-D14836?style=flat-square&logo=gmail&logoColor=white" alt="email">
+  <a href="mailto:abhisheksingireddy31@gmail.com">
+    <img src="https://img.shields.io/badge/abhisheksingireddy31%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="email">
   </a>
   <a href="https://github.com/Abhishekreddy31">
     <img src="https://img.shields.io/github/followers/Abhishekreddy31?label=Follow&style=flat-square&logo=github" alt="followers">
